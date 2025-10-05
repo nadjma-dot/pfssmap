@@ -197,7 +197,7 @@
 				<Title>routes_nationale___ndu_routes</Title>
 				<Abstract>GH:routes_nationale___ndu_routes ABSTRACT</Abstract>
 				<KeywordList>
-					<Keyword>group:shp:::disabledownload:notListing::maxZoom:5</Keyword>
+					<Keyword>group:shp:::disabledownload:notListing::maxZoom:6</Keyword>
 				</KeywordList>
 				<SRS>EPSG:4326</SRS>
 				<LatLonBoundingBox minx="43.231295787366484" miny="-12.384040664339539" maxx="44.53947250568739" maxy="-11.365730819162113"></LatLonBoundingBox>
@@ -217,7 +217,7 @@
 				<Title>ndu_iles</Title>
 				<Abstract>GH:ndu_iles ABSTRACT</Abstract>
 				<KeywordList>
-					<Keyword>group:shp::://github.com/nadjma-dot/pfssmap/releases/download/Map_Download/ndu_iles.zip:notListing::maxZoom:5</Keyword>
+					<Keyword>group:shp:::disabledownload:notListing::maxZoom:6</Keyword>
 				</KeywordList>
 				<SRS>EPSG:4326</SRS>
 				<LatLonBoundingBox minx="43.22855600035916" miny="-13.000371895746355" maxx="45.30011189045144" maxy="-11.365275999987347"></LatLonBoundingBox>
@@ -237,7 +237,7 @@
 				<Title>satellite</Title>
 				<Abstract>GH:satellite ABSTRACT</Abstract>
 				<KeywordList>
-					<Keyword>group:tif:::disabledownload:notListing::maxZoom:5</Keyword>
+					<Keyword>group:tif:::disabledownload:notListing::maxZoom:6</Keyword>
 				</KeywordList>
 				<SRS>EPSG:4326</SRS>
 				<LatLonBoundingBox minx="-180.0" miny="-85.0511287798066" maxx="180.0" maxy="85.0511287798066"></LatLonBoundingBox>
